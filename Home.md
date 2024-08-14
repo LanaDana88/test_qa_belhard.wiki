@@ -11,7 +11,9 @@ Welcome to the test_qa_belhard wiki!
 <details close>
 
 
-<summary> Lesson_2</summary>
+<summary> Lesson_2 </summary>
+
+
 * [lesson_2](Lesson_2)
   * [about](Lesson_2/about)
 
