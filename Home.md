@@ -10,7 +10,10 @@ Welcome to the test_qa_belhard wiki!
 
 <details close>
 
-<summary>[Lessons](Lesson_1/about)</summary>
+
+<summary> Lesson_2</summary>
+* [lesson_2](Lesson_2)
+  * [about](Lesson_2/about)
 
 </details>
 
