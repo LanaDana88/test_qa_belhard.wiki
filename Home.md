@@ -6,6 +6,7 @@ Welcome to the test_qa_belhard wiki!
 Содержимое
 
 * [lesson_1](Lesson_1)
+  * [lesson_1](Lesson_1/about)
 
 <details close>
 
