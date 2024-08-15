@@ -1,7 +1,7 @@
 Welcome to the test_qa_belhard wiki!
 
 <details close>
-<summary> Zagolovki</summary>
+<summary> Cours for QA level prof </summary>
 
 Содержание
 
